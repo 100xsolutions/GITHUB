@@ -3,7 +3,7 @@
 > **A premium, hand-picked collection of 200+ high-impact open-source repositories**  
 > across **Web Development, DevOps, AI, Cloud & Cybersecurity** — updated for **2026**.
 
-> Curated and maintained by **[100xSolutions](https://100xsolutions.live)** —  
+> Curated and maintained by **[100xSolutions](https://100xsolutions.live)** :
 > an AI & Automation-first technology company helping businesses scale faster.
 
 ---
